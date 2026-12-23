@@ -83,9 +83,9 @@ const portfolio = {
       title: "锦涵云音乐",
       description: "爬虫采集到的音乐制作的仿网易云风格在线音乐播放器，支持歌单切换、播放控制、进度拖拽与歌词展示。",
       tags: ["JavaScript", "Audio API", "UI Design"],
-      link: "Portfolio/开阳云音乐网站.html",
+      link: "Portfolio/锦涵云音乐网站.html",
       accent: "blue",
-      bgImage: "Portfolio/bgimgs/开阳云音乐.png"
+      bgImage: "Portfolio/bgimgs/锦涵云音乐.png"
     },
     {
       category: "creative",
